@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "Welcome to MacOSify for Kali Linux by @aj05hacker (Enhanced Edition)!"
+echo "Welcome to MacOSify for Kali Linux by @abdulhajees (Enhanced Edition)!"
 
 # Update and install required packages
 sudo apt update && sudo apt install -y gnome-tweaks gnome-shell-extensions curl git fonts-font-awesome
